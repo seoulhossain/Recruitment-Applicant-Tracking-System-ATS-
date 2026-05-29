@@ -36,8 +36,8 @@ Integrated Gmail SMTP for automated email notifications:
 
 #### Configuration:
 - Email Backend: Gmail SMTP (port 587, TLS)
-- Sender: tk839587@gmail.com
-- App Password: kxfo cyzy ijtb wysx (stored in environment variables)
+- Sender: seoulhossain27@gmail.com
+- App Password: yvaf vyaj pbtx jpal (stored in environment variables)
 
 ## Backend Setup
 
