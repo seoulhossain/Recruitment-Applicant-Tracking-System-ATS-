@@ -1,0 +1,107 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  body {
+    @apply bg-surface text-ink font-sans antialiased;
+    background-image:
+      radial-gradient(circle at 12% 16%, rgba(242, 184, 116, 0.35), transparent 45%),
+      radial-gradient(circle at 85% 18%, rgba(31, 107, 122, 0.28), transparent 40%),
+      radial-gradient(circle at 45% 85%, rgba(209, 106, 67, 0.2), transparent 45%),
+      linear-gradient(120deg, #fbf6ef 0%, #f2e7d8 55%, #efe3d3 100%);
+    min-height: 100vh;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-display text-ink;
+  }
+
+  a {
+    @apply text-ink/70 hover:text-ink transition-colors;
+  }
+
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    @apply outline-none ring-2 ring-copper/40 ring-offset-2 ring-offset-surface;
+  }
+
+  ::selection {
+    background-color: rgba(209, 106, 67, 0.25);
+  }
+}
+
+@layer components {
+  .panel {
+    @apply rounded-3xl border border-dune/40 bg-mist/85 backdrop-blur-xl shadow-soft;
+  }
+
+  .panel-strong {
+    @apply rounded-3xl border border-dune/50 bg-white/90 shadow-glow;
+  }
+
+  .card {
+    @apply rounded-3xl border border-dune/40 bg-white/80 p-5 shadow-card;
+  }
+
+  .badge {
+    @apply inline-flex items-center gap-2 rounded-full border px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.25em];
+  }
+
+  .btn-primary {
+    @apply rounded-full bg-ink px-5 py-2.5 text-sm font-semibold text-white shadow-soft transition duration-200 hover:-translate-y-0.5;
+  }
+
+  .btn-secondary {
+    @apply rounded-full border border-ink/20 bg-white/80 px-4 py-2 text-sm font-semibold text-ink/70 transition duration-200 hover:border-ink/40;
+  }
+
+  .btn-ghost {
+    @apply rounded-full border border-dune/50 bg-mist/70 px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-ink/70 transition duration-200 hover:border-ink/30;
+  }
+
+  .btn-danger {
+    @apply rounded-full border border-copper/40 bg-copper/15 px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-copper transition duration-200 hover:border-copper/60;
+  }
+
+  .btn-primary:disabled,
+  .btn-secondary:disabled,
+  .btn-ghost:disabled,
+  .btn-danger:disabled {
+    @apply cursor-not-allowed opacity-50;
+  }
+
+  .input-field {
+    @apply w-full rounded-2xl border border-dune/40 bg-white/85 px-4 py-3 text-sm text-ink placeholder:text-ink/40 focus:border-copper/40 focus:outline-none focus:ring-2 focus:ring-copper/20;
+  }
+
+  .select-field {
+    @apply w-full rounded-2xl border border-dune/40 bg-white/85 px-4 py-3 text-sm text-ink focus:border-copper/40 focus:outline-none focus:ring-2 focus:ring-copper/20;
+  }
+
+  .gradient-bar {
+    height: 3px;
+    background: linear-gradient(120deg, #d16a43, #f2b874, #1f6b7a);
+    background-size: 200% 200%;
+  }
+}
+
+@layer utilities {
+  .text-glow {
+    text-shadow: 0 18px 35px rgba(15, 23, 42, 0.25);
+  }
+
+  .bg-grid {
+    background-image: linear-gradient(rgba(15, 20, 32, 0.08) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(15, 20, 32, 0.08) 1px, transparent 1px);
+    background-size: 120px 120px;
+  }
+}
