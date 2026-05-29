@@ -76,9 +76,9 @@
 └─────────────────────────────────────────────────────────────────────┘
 
 .env (System Environment)
-  ├── EMAIL_HOST_USER = tk839587@gmail.com
-  ├── EMAIL_HOST_PASSWORD = kxfo cyzy ijtb wysx
-  └── DEFAULT_FROM_EMAIL = tk839587@gmail.com
+  ├── EMAIL_HOST_USER = seoulhossain27@gmail.com
+  ├── EMAIL_HOST_PASSWORD = yvaf vyaj pbtx jpal
+  └── DEFAULT_FROM_EMAIL = seoulhossain27@gmail.com
           │
           ↓
 config/settings.py
@@ -307,7 +307,7 @@ Candidate Profile
   │
   ├────────────────────────────────────────→ UI Updated
   │
-  └─────────────────────────→ Email Sent to tk839587@gmail.com
+  └─────────────────────────→ Email Sent to seoulhossain27@gmail.com
 
 
 Recruiter Dashboard
